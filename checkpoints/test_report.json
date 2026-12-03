@@ -1,0 +1,36 @@
+{
+  "default_threshold_0.5": {
+    "threshold": 0.5,
+    "cls_acc_all": 0.03125,
+    "cls_acc_clean": 0.03333333333333333,
+    "cls_acc_occluded": 0.029411764705882353,
+    "occ_precision": 0.0,
+    "occ_recall": 0.0,
+    "occ_f1": 0.0,
+    "occ_pr_auc": 0.9833889438128193,
+    "missed_occlusions_fn": 34,
+    "false_alarms_fp": 0,
+    "tp": 0,
+    "tn": 30
+  },
+  "safety_threshold_recall>=0.99": {
+    "threshold": 0.49099525809288025,
+    "cls_acc_all": 0.03125,
+    "cls_acc_clean": 0.03333333333333333,
+    "cls_acc_occluded": 0.029411764705882353,
+    "occ_precision": 0.7083333333333334,
+    "occ_recall": 1.0,
+    "occ_f1": 0.8292682926829268,
+    "occ_pr_auc": 0.9833889438128193,
+    "missed_occlusions_fn": 0,
+    "false_alarms_fp": 14,
+    "tp": 34,
+    "tn": 16
+  },
+  "recall_by_coverage_at_safety_threshold": {
+    "0%-20%": 1.0,
+    "20%-30%": 1.0,
+    "30%-40%": 1.0,
+    "40%-55%": 1.0
+  }
+}
